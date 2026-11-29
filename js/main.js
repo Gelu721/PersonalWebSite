@@ -9,7 +9,6 @@ const store = {
   get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
   set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } },
 };
-const files = { hero: 'hero.html', about: 'about.md', stack: 'stack.yml', experience: 'experience.cs', education: 'education.json', contact: 'deploy.sh' };
 
 let lang = html.lang === 'ro' ? 'ro' : 'en';
 const motionOn = () => html.dataset.motion !== 'off';
@@ -116,7 +115,7 @@ function updatePill(stalled) {
   const blocked = !done && performance.now() < blockedUntil;
   const text = done ? t(ui.build.done)
     : blocked ? t(ui.build.blocked)
-    : sec ? `${t(ui.build.building)} ${files[sec] || ''}` : t(ui.build.idle);
+    : sec && ui.sections[sec] ? `${t(ui.build.building)} ${t(ui.sections[sec])}` : t(ui.build.idle);
   const pctText = `${Math.floor(pct * 100)}%`;
   const key = text + pctText + done;
   if (key === lastPill) return;

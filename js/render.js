@@ -301,7 +301,7 @@ export function render(lang) {
 
   /* ---------- footer ---------- */
   const footer = `
-    <p>${esc(t(ui.footer.crew))} © ${new Date().getFullYear()} ${esc(profile.fullName)}</p>
+    <p>${esc(t(ui.footer.crew))} ${esc(profile.fullName)} · © ${new Date().getFullYear()}</p>
     <div class="footer-actions">
       <button class="btn btn-ghost" id="rebuildBtn" type="button">↺ ${esc(t(ui.footer.rebuild))}</button>
       <button class="btn btn-ghost" id="motionBtn" type="button" data-on="${esc(t(ui.footer.motionOn))}" data-off="${esc(t(ui.footer.motionOff))}"></button>
