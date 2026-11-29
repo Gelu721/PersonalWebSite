@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gelu Cojocariu · Full Stack Developer</title>
+    <meta name="description" content="Full Stack Developer from Suceava, Romania, building web apps, APIs and mobile apps with ASP.NET Core, SQL Server, Flutter and Docker." />
+    <meta name="theme-color" content="#0a1a33" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Gelu Cojocariu · Full Stack Developer" />
+    <meta property="og:description" content="A CV that a crew of tiny robots builds while you scroll. ASP.NET Core, SQL Server, Flutter, Docker." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script>
+      // Before first paint: pick language and motion so nothing flashes.
+      (() => {
+        const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+        const q = new URLSearchParams(location.search).get('lang');
+        let lang = q || get('lang') || ((navigator.language || '').toLowerCase().startsWith('ro') ? 'ro' : 'en');
+        if (lang !== 'ro') lang = 'en';
+        let motion = get('motion');
+        if (motion !== 'on' && motion !== 'off') motion = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on';
+        const d = document.documentElement;
+        d.lang = lang;
+        d.dataset.motion = motion;
+        d.classList.add('js');
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Gelu Valerică Cojocariu",
+        "jobTitle": "Full Stack Developer",
+        "address": { "@type": "PostalAddress", "addressLocality": "Suceava", "addressCountry": "RO" },
+        "alumniOf": "Ștefan cel Mare University of Suceava",
+        "knowsLanguage": ["ro", "en"]
+      }
+    </script>
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div class="blueprint" aria-hidden="true"></div>
+    <header class="nav" id="nav"></header>
+    <main id="app">
+      <noscript>
+        <section class="noscript">
+          <h1>Gelu Cojocariu · Full Stack Developer</h1>
+          <p>This site is built live by a crew of tiny robots, which needs JavaScript.
+            Meanwhile, here is the <a href="cv/Gelu-Cojocariu-CV-EN.pdf">CV in English</a>
+            or <a href="cv/Gelu-Cojocariu-CV-RO.pdf">in Romanian</a>.</p>
+        </section>
+      </noscript>
+    </main>
+    <footer class="footer" id="footer"></footer>
+    <canvas id="crew" aria-hidden="true"></canvas>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+# Claude Code local config (preview launcher, permissions)
+.claude/
+
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+*.log
