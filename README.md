@@ -14,6 +14,14 @@ Then open http://localhost:5173 (Romanian: `?lang=ro`). Opening `index.html` dir
 
 All text is in `js/data.js`, in English and Romanian side by side.
 
+## Share image
+
+`og.png` is the picture LinkedIn, WhatsApp and others show for the link. Its design is `tools/og.html`; after changing it, rebuild the PNG with:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/make-og.ps1
+```
+
 ## Deploy it
 
 Upload everything except `serve.ps1` and `.claude/` to any static host (Netlify drop, Cloudflare Pages, GitHub Pages).

@@ -1,0 +1,143 @@
+<!doctype html>
+<!--
+  Source of og.png, the 1200×630 image shown when the site is shared (LinkedIn, WhatsApp, Slack…).
+  Regenerate with:  powershell -ExecutionPolicy Bypass -File tools/make-og.ps1
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Share image</title>
+<style>
+  @font-face { font-family: 'Space Grotesk'; font-weight: 300 700; src: url(../assets/fonts/space-grotesk-latin-wght-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 100 900; src: url(../assets/fonts/inter-latin-wght-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'JetBrains Mono'; font-weight: 100 800; src: url(../assets/fonts/jetbrains-mono-latin-wght-normal.woff2) format('woff2'); }
+  :root { --bg: #0a1a33; --line: #6cc7ff; --dim: rgba(108,199,255,.38); --paper: #f4efe3; --paper2: #ebe3d0; --ink: #10213b; --soft: #4b5b76; --amber: #ffbe2e; --amber-deep: #e59a00; --muted: #93a9cc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative; font-family: Inter, sans-serif; color: #fff;
+    background:
+      radial-gradient(ellipse at 30% 0%, rgba(40,110,200,.28), transparent 60%),
+      linear-gradient(rgba(120,190,255,.11) 1px, transparent 1px) 0 0 / 120px 120px,
+      linear-gradient(90deg, rgba(120,190,255,.11) 1px, transparent 1px) 0 0 / 120px 120px,
+      linear-gradient(rgba(120,190,255,.06) 1px, transparent 1px) 0 0 / 24px 24px,
+      linear-gradient(90deg, rgba(120,190,255,.06) 1px, transparent 1px) 0 0 / 24px 24px,
+      var(--bg);
+  }
+  .left { position: absolute; left: 72px; top: 64px; width: 620px; }
+  .kicker { font: 500 22px 'JetBrains Mono', monospace; color: var(--amber); }
+  h1 { margin-top: 22px; font: 700 112px/.92 'Space Grotesk', sans-serif; letter-spacing: -.04em; }
+  .role { margin-top: 28px; font: 600 34px 'JetBrains Mono', monospace; color: var(--amber); }
+  .role i { font-style: normal; color: var(--line); }
+  .stack { margin-top: 14px; font: 500 23px Inter, sans-serif; color: var(--muted); }
+  .badge {
+    position: absolute; left: 72px; bottom: 58px; display: flex; align-items: center; gap: 12px;
+    padding: 12px 20px; border-radius: 12px; background: var(--paper); color: var(--ink);
+    font: 600 21px 'Space Grotesk', sans-serif; box-shadow: 6px 6px 0 rgba(2,8,20,.45);
+  }
+  .badge b { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #4fe3a5; box-shadow: 0 0 10px #4fe3a5; }
+  .url { position: absolute; right: 70px; bottom: 30px; font: 500 17px 'JetBrains Mono', monospace; color: var(--muted); }
+
+  /* the tower */
+  .tower { position: absolute; left: 744px; top: 184px; width: 390px; }
+  .slot { height: 46px; border: 2px dashed var(--dim); border-radius: 8px; }
+  .floor {
+    position: relative; height: 46px; margin-top: 7px; padding: 0 14px; border-radius: 8px;
+    display: flex; align-items: center; gap: 12px; color: var(--ink);
+    background: linear-gradient(180deg, #fbf7ee, var(--paper)); box-shadow: 6px 6px 0 rgba(2,8,20,.45);
+    font: 600 18px 'Space Grotesk', sans-serif;
+  }
+  .floor::after { content: ''; position: absolute; left: 6px; right: 6px; bottom: -5px; height: 3px; border-radius: 2px;
+    background: repeating-linear-gradient(135deg, var(--amber) 0 8px, var(--ink) 8px 16px); }
+  .floor span { font: 700 14px 'JetBrains Mono', monospace; color: var(--amber-deep); width: 26px; }
+  .floor em { margin-left: auto; font: 500 12.5px 'JetBrains Mono', monospace; font-style: normal; padding: 4px 7px; border-radius: 6px; background: var(--paper2); }
+  .lowering { position: absolute; left: 0; right: 0; top: -58px; }
+  .ground { height: 12px; margin: 9px -24px 0; border-top: 2px solid var(--line);
+    background: repeating-linear-gradient(135deg, var(--dim) 0 1px, transparent 1px 9px); }
+  .rail { position: absolute; top: -20px; bottom: 12px; border-left: 2px dashed var(--dim); }
+
+  svg.layer { position: absolute; inset: 0; width: 1200px; height: 630px; overflow: visible; }
+  .bubble { font: 700 15px 'JetBrains Mono', monospace; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <p class="kicker">// a CV that builds itself</p>
+    <h1>Gelu<br />Cojocariu</h1>
+    <p class="role"><i>&gt;</i> Full Stack Developer</p>
+    <p class="stack">ASP.NET Core · SQL Server · Flutter · Docker</p>
+  </div>
+  <div class="badge"><b></b>Built live by a crew of tiny robots, as you scroll</div>
+  <div class="url">gelu721.github.io/PersonalWebSite</div>
+
+  <div class="tower">
+    <div class="rail" style="left:-12px"></div><div class="rail" style="right:-12px"></div>
+    <div class="slot" style="position:relative">
+      <div class="floor lowering"><span>L6</span>Mobile<em>Flutter · Dart</em></div>
+    </div>
+    <div class="floor"><span>L5</span>Frontend<em>JS · Bootstrap</em></div>
+    <div class="floor"><span>L4</span>Architecture<em>Clean · Vertical Slice</em></div>
+    <div class="floor"><span>L3</span>Backend · .NET<em>C# · ASP.NET Core</em></div>
+    <div class="floor"><span>L2</span>Databases<em>SQL Server</em></div>
+    <div class="floor"><span>L1</span>Foundations<em>C · Java</em></div>
+    <div class="ground"></div>
+  </div>
+
+  <svg class="layer" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <!-- the same robot the site draws on its canvas (crew.js), as a reusable shape -->
+      <g id="body">
+        <rect x="-11" y="-8" width="22" height="17" rx="5" fill="#eef3fb" stroke="#0b1830" stroke-width="1.5" />
+        <rect x="-8" y="-4.5" width="16" height="8.5" rx="3" fill="#0b1830" />
+        <rect x="-5.2" y="-1.8" width="3" height="3.6" fill="#5ee1ff" />
+        <rect x="2.2" y="-1.8" width="3" height="3.6" fill="#5ee1ff" />
+        <circle cx="-8.2" cy="6" r=".9" fill="#9fb0c9" /><circle cx="8.2" cy="6" r=".9" fill="#9fb0c9" />
+        <path d="M-10 -8 A10 10 0 0 1 10 -8 Z" fill="var(--hat)" stroke="#0b1830" stroke-width="1.5" />
+        <rect x="-13" y="-9.5" width="26" height="3.4" rx="1.7" fill="var(--hat)" stroke="#0b1830" stroke-width="1.5" />
+        <rect x="-1" y="-17" width="2" height="7" fill="rgba(255,255,255,.45)" />
+      </g>
+      <g id="flyer">
+        <line x1="0" y1="-17" x2="0" y2="-21" stroke="#0b1830" stroke-width="1.6" />
+        <ellipse cx="0" cy="-21.5" rx="13" ry="1.8" fill="rgba(221,233,255,.6)" />
+        <circle cx="0" cy="-21.5" r="1.6" fill="#0b1830" />
+        <line x1="-4" y1="8" x2="-4.5" y2="11.5" stroke="#0b1830" stroke-width="2" stroke-linecap="round" />
+        <line x1="4" y1="8" x2="4.5" y2="11.5" stroke="#0b1830" stroke-width="2" stroke-linecap="round" />
+        <use href="#body" />
+      </g>
+      <g id="sitter">
+        <line x1="-5" y1="8" x2="-6" y2="14" stroke="#0b1830" stroke-width="2" stroke-linecap="round" />
+        <line x1="5" y1="8" x2="6" y2="14" stroke="#0b1830" stroke-width="2" stroke-linecap="round" />
+        <rect x="-8.5" y="13" width="4.5" height="2.4" fill="#0b1830" /><rect x="4" y="13" width="4.5" height="2.4" fill="#0b1830" />
+        <use href="#body" />
+      </g>
+    </defs>
+
+    <!-- two lifters lowering the Mobile floor on cables (floor top edge is at y = 184 - 58 = 126) -->
+    <line x1="806" y1="102" x2="806" y2="124" stroke="#0b1830" stroke-width="2.2" />
+    <line x1="806" y1="102" x2="806" y2="124" stroke="rgba(221,233,255,.7)" stroke-width=".9" />
+    <line x1="1072" y1="102" x2="1072" y2="124" stroke="#0b1830" stroke-width="2.2" />
+    <line x1="1072" y1="102" x2="1072" y2="124" stroke="rgba(221,233,255,.7)" stroke-width=".9" />
+    <use href="#flyer" transform="translate(806 82) scale(1.9)" style="--hat:#ffbe2e" />
+    <use href="#flyer" transform="translate(1072 82) scale(1.9)" style="--hat:#ff8a3d" />
+
+    <!-- one robot taking a break on top of the Frontend floor (top edge y = 237), one painting the Architecture floor -->
+    <use href="#sitter" transform="translate(1094 215) scale(1.7)" style="--hat:#b6f24a" />
+    <use href="#flyer" transform="translate(712 270) scale(1.6) rotate(-12)" style="--hat:#5ee1ff" />
+
+    <!-- speech bubble, pointing right at the resting robot -->
+    <g transform="translate(990 212)">
+      <rect x="-70" y="-15" width="122" height="30" rx="8" fill="#f4efe3" stroke="#0b1830" stroke-width="1.6" />
+      <path d="M51 -6 L64 0 L51 6" fill="#f4efe3" stroke="#0b1830" stroke-width="1.6" stroke-linejoin="round" />
+      <rect x="49" y="-5" width="4" height="10" fill="#f4efe3" />
+      <text x="-9" y="1" text-anchor="middle" dominant-baseline="middle" class="bubble" fill="#10213b">Hire Gelu?</text>
+    </g>
+
+    <!-- sparks where the painter works -->
+    <g stroke-linecap="round" stroke-width="2.2">
+      <line x1="738" y1="318" x2="728" y2="306" stroke="#ffd36b" />
+      <line x1="740" y1="320" x2="750" y2="308" stroke="#ffbe2e" />
+      <line x1="737" y1="322" x2="724" y2="322" stroke="#fff3c4" />
+    </g>
+  </svg>
+</body>
+</html>
