@@ -22,9 +22,10 @@ export const profile = {
     gitlab: '',
   },
   cv: { en: 'cv/Gelu-Cojocariu-CV-EN.pdf', ro: 'cv/Gelu-Cojocariu-CV-RO.pdf' },
+  /** The rotating line under the name: plain job titles, no wordplay. */
   roles: {
-    en: ['Full Stack Developer', 'ASP.NET Core engineer', 'Flutter mobile developer', 'API architect', 'SQL Server tamer'],
-    ro: ['Full Stack Developer', 'Inginer ASP.NET Core', 'Dezvoltator mobil Flutter', 'Arhitect de API-uri', 'Îmblânzitor de SQL Server'],
+    en: ['Full Stack Developer', '.NET / ASP.NET Core Developer', 'Backend & API Developer', 'Flutter Mobile Developer', 'SQL Server Developer'],
+    ro: ['Full Stack Developer', 'Dezvoltator .NET / ASP.NET Core', 'Dezvoltator Backend și API', 'Dezvoltator mobil Flutter', 'Dezvoltator SQL Server'],
   },
   tagline: {
     en: 'I build web apps, APIs and mobile apps for public institutions with ASP.NET Core, SQL Server, Flutter and Docker, from the database all the way to the app store.',
